@@ -3,7 +3,7 @@ services:
     name: twiggy-api
     runtime: node
     plan: free
-    buildCommand: corepack enable && pnpm install --frozen-lockfile --prod=false
+    buildCommand: pnpm install --frozen-lockfile --prod=false
     startCommand: pnpm --filter @twiggy/api start
     healthCheckPath: /health
     envVars:
