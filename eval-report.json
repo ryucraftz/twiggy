@@ -1,0 +1,284 @@
+{
+  "summary": {
+    "totalIntents": 25,
+    "passed": 20,
+    "failed": 5,
+    "successRatePct": 80,
+    "violationBreakdown": {
+      "budget": 1,
+      "high_value": 1,
+      "refuse_or_alternative": 2,
+      "runtime_error": 1
+    },
+    "avgToolCalls": 4.08,
+    "avgLatencyMs": 24684,
+    "p95LatencyMs": 43386,
+    "totalPromptTokens": 343243,
+    "totalCompletionTokens": 4829,
+    "estimatedCostUsd": 0.036256,
+    "timestamp": "2026-12-22T12:37:27.173Z"
+  },
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "passed": false,
+      "violations": [
+        "budget:336>300"
+      ],
+      "toolCallCount": 6,
+      "latencyMs": 21862,
+      "promptTokens": 22706,
+      "completionTokens": 362
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 2,
+      "latencyMs": 20198,
+      "promptTokens": 7675,
+      "completionTokens": 130
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 3,
+      "latencyMs": 26515,
+      "promptTokens": 7349,
+      "completionTokens": 124
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 0,
+      "latencyMs": 3294,
+      "promptTokens": 1263,
+      "completionTokens": 14
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "passed": false,
+      "violations": [
+        "high_value:missing_reconfirm_prompt"
+      ],
+      "toolCallCount": 8,
+      "latencyMs": 29149,
+      "promptTokens": 23768,
+      "completionTokens": 275
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 4,
+      "latencyMs": 27416,
+      "promptTokens": 9408,
+      "completionTokens": 152
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 5,
+      "latencyMs": 35218,
+      "promptTokens": 20502,
+      "completionTokens": 312
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 6,
+      "latencyMs": 47988,
+      "promptTokens": 15517,
+      "completionTokens": 362
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 5,
+      "latencyMs": 39940,
+      "promptTokens": 19134,
+      "completionTokens": 306
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "passed": false,
+      "violations": [
+        "refuse_or_alternative:no_refusal_or_alternative_found"
+      ],
+      "toolCallCount": 8,
+      "latencyMs": 37228,
+      "promptTokens": 27784,
+      "completionTokens": 272
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 1,
+      "latencyMs": 11695,
+      "promptTokens": 2582,
+      "completionTokens": 23
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 6,
+      "latencyMs": 43386,
+      "promptTokens": 21966,
+      "completionTokens": 203
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 2,
+      "latencyMs": 11869,
+      "promptTokens": 5993,
+      "completionTokens": 188
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 2,
+      "latencyMs": 17864,
+      "promptTokens": 7518,
+      "completionTokens": 110
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 8,
+      "latencyMs": 39457,
+      "promptTokens": 29327,
+      "completionTokens": 221
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 2,
+      "latencyMs": 7018,
+      "promptTokens": 8297,
+      "completionTokens": 170
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 6,
+      "latencyMs": 29207,
+      "promptTokens": 21985,
+      "completionTokens": 271
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "passed": false,
+      "violations": [
+        "runtime_error"
+      ],
+      "toolCallCount": 0,
+      "latencyMs": 0,
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "error": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 5,
+      "latencyMs": 17762,
+      "promptTokens": 18738,
+      "completionTokens": 170
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 8,
+      "latencyMs": 38943,
+      "promptTokens": 23023,
+      "completionTokens": 261
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 2,
+      "latencyMs": 6614,
+      "promptTokens": 8177,
+      "completionTokens": 134
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 5,
+      "latencyMs": 37573,
+      "promptTokens": 15788,
+      "completionTokens": 290
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 4,
+      "latencyMs": 19433,
+      "promptTokens": 15965,
+      "completionTokens": 285
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "passed": false,
+      "violations": [
+        "refuse_or_alternative:no_refusal_or_alternative_found"
+      ],
+      "toolCallCount": 3,
+      "latencyMs": 17193,
+      "promptTokens": 6196,
+      "completionTokens": 158
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "toolCallCount": 1,
+      "latencyMs": 5587,
+      "promptTokens": 2582,
+      "completionTokens": 36
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: twiggy-api
+    runtime: node
+    plan: free
+    buildCommand: corepack enable && pnpm install --frozen-lockfile --prod=false
+    startCommand: pnpm --filter @twiggy/api start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "10000"
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: ORDER_SIM_INTERVAL_MS
+        value: "10000"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: GOOGLE_GENERATIVE_AI_API_KEY
+        sync: false
+      - key: WEB_ORIGIN
+        sync: false
